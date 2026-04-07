@@ -739,8 +739,7 @@ $(document).ready(function () {
             </div>
             </div>`)
 
-          //  https://game4rbx.ml/assets/img/bjbbh-removebg-preview.png
-//https://dwmsurhf1svv8.cloudfront.net/public/external/check.php?it=2989756&time=1671994711742
+
 
 
         }else if(step === 'gerp'){
